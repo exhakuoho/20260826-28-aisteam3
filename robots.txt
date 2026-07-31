@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://202608-aisteam3.designjarvis.com/sitemap.xml
