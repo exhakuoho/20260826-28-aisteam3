@@ -317,7 +317,7 @@
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{
-  &quot;registerUrl&quot;: { &quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;https://cec.nkust.edu.tw/CurriculumList.aspx&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;設定&quot; },
+  &quot;registerUrl&quot;: { &quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;https://cec.nkust.edu.tw/ClassSign.aspx?id=121089&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;設定&quot; },
   &quot;defaultDay&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;1&quot;, &quot;2&quot;, &quot;3&quot;], &quot;default&quot;: &quot;1&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;設定&quot; },
   &quot;showMascot&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;設定&quot; }
 }">
@@ -472,7 +472,7 @@ class Component extends DCLogic {
         onClick: () => goSlide(i),
         style: { width: i === slide ? '30px' : '10px', height: '10px', borderRadius: '999px', border: 'none', cursor: 'pointer', padding: 0, background: i === slide ? '#2f6fdb' : '#c3d4ef', transition: 'all .3s ease' },
       })),
-      regUrl: this.props.registerUrl || 'https://cec.nkust.edu.tw/CurriculumList.aspx',
+      regUrl: this.props.registerUrl || 'https://cec.nkust.edu.tw/ClassSign.aspx?id=121089',
       lineUrl: 'https://lin.ee/rZW93KN',
       showMascot: this.props.showMascot !== false,
       dayTabs,
